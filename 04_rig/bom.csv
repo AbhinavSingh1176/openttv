@@ -1,0 +1,61 @@
+group,item,spec,qty,vendor,unit_price_usd,status,notes
+Test vehicle,Copper test vehicle,C110; 50x50x30 base; 25.4 neck x 40; 4 heater bores; 4 TC holes; 2x M3 for KSD301,1,PCBWay CNC,TBD,to quote,Future Innovators 50% up to $200; laser-engrave PCBWay logo on a side face
+Test vehicle,Reference plate,AlSi10Mg SLM; Hoang 0.5 mm pins; machined base; 2 sensor grooves,1,PCBWay 3D print,92.23 + 70 machining,quoted,Waiting on Sophie's final quote for grooved file
+Test vehicle,Manifold,ABS/ASA FDM sealed or high-temp resin; not standard resin,1,TBD (ask PCBWay),TBD,NOT DESIGNED,CAD needed before first real-plate wet test
+Test vehicle,Manifold gasket,0.5-1 mm silicone sheet or O-ring cord,1,Amazon/AliExpress,5,NEW,
+Heat and power,Cartridge heater,Kee Pang 6x20 mm 24 V 80 W 1 m leads,6,AliExpress,3.63,in cart,4 used + 2 spares
+Heat and power,24 V PSU,Mean Well LRS-450-24 (genuine),1,Digi-Key/Mouser/Amazon,40,to buy,Not AliExpress
+Heat and power,DC SSR,EARU SSR-40DD,1,AliExpress,4.79,in cart,
+Heat and power,SSR heatsink,10-40 A,1,AliExpress,2.10 + 2.49 ship,in cart,
+Heat and power,Power monitor,INA260,1,AliExpress,10.25 + 5.28 ship,in cart,
+Heat and power,Buck converter,XL4015 24 V to 12 V for pump and fans,1,AliExpress,1.98,in cart,
+Heat and power,Fuse holder,Blade medium 14 AWG,1,AliExpress,1.09,in cart,
+Heat and power,Blade fuses,15 A ATO/ATC,5,Auto parts store,3,NEW,Replace the 20 A fuse
+Heat and power,Safety relay,24 V coil 40 A automotive relay with wired socket,1,AliExpress,5.39,in cart,KSD301 and E-stop in the coil circuit
+Heat and power,E-stop,22 mm mushroom button 1NC,1,AliExpress,3.25,in cart,
+Heat and power,Thermal cutoff,KSD301 120 C NC (2 pcs),1,AliExpress,2.64,in cart,Bolt to copper base
+Heat and power,Mains cord,3-prong cord with fork terminals or fused IEC inlet with switch,1,Amazon/hardware store,10,NEW,
+Heat and power,PSU cover or enclosure,Covers LRS mains terminals,1,Amazon/print,8,NEW,
+Heat and power,GFCI adapter,Plug-in GFCI,1,Hardware store,18,NEW,Required with water on the bench
+Heat and power,Wire,16 AWG silicone red/black 1 m,1,AliExpress,3.09,in cart,
+Heat and power,Lever connectors,Orange 10 pcs,1,AliExpress,2.79,in cart,
+Heat and power,Ferrules or fork terminals + crimper,For PSU screw terminals,1,Amazon,12,NEW,Skip if owned
+Sensors,Water RTDs,Realpoy MAX31865 1 Set (board + PT100),2,AliExpress,5.25,in cart,Inlet and outlet; calibrate as a pair
+Sensors,Neck thermocouples,Type K armored WRNK-191; 1.0 mm sheath x 200 mm,6,AliExpress,4.65 + 9.11 ship,in cart,4 neck + 2 spare; copper holes become 1.2 mm; ask seller if ungrounded
+Sensors,Plate-base thermocouples,Fine wire 36-30 AWG welded bead Type K,3,Omega/Amazon,5-10,buy in Jan,2 + 1 spare; for 0.76 mm grooves; not needed until the plate arrives
+Sensors,Thermocouple amplifiers,MAX31856 (CJMCU),6,AliExpress,5.03,in cart,4 neck + 2 plate
+Sensors,ADC,ADS1115 purple (with level translator),1,AliExpress,1.87,in cart,Pressure sensor
+Sensors,Differential pressure sensor,Wet/wet 0-50 kPa; 0.5-4.5 V or 4-20 mA,1,AliExpress/Amazon,40-70,to buy,Must be wet/wet; dry-port sensors fail with water
+Sensors,Flow meter,YF-S401 0.3-6 L/min,1,AliExpress,3.49,in cart,Small bore: check its pressure drop during tare
+Sensors,Clamp force,Bathroom scale (borrow),1,-,0,borrow,Load cell + HX711 is the upgrade later
+Electronics,Microcontroller,ESP32 or Arduino,1,VIM,0,reuse,Needs 8 SPI chip-selects
+Electronics,Prototyping,Breadboard/perfboard + Dupont jumpers + screw terminals + headers,1,AliExpress,8,NEW,
+Loop,Pump,DDC 12 V PWM (not D5),1,Used/PER/Amazon,40-70,to buy,Need ~40 kPa at 2 L/min
+Loop,Radiator + fan,120 or 240 mm; prefer aluminum; PWM fan,1,Used/PER/Amazon,30-50,to buy,Aluminum avoids galvanic issue with plate
+Loop,Reservoir,1.5-2 L container with bulkheads,1,Hardware store,10,to buy,Smaller than 5 L for faster warm-up
+Loop,Tubing,10 mm ID soft tubing,3 m,Amazon,10,to buy,
+Loop,Fittings,G1/4 barbs; tees x4; throttle valve; inline filter,1,Amazon/AliExpress,40-60,to buy,
+Loop,Barb reducers,10 mm to YF-S401 barb,2,AliExpress,3,NEW,
+Loop,PT100 probe ports,G1/4 plugs drilled for probe + epoxy,2,AliExpress,3,NEW,
+Loop,Sensor-line bleed valves,Small ball or needle valves,2,AliExpress,6,NEW,
+Loop,Small-bore sensor tubing,4-6 mm,2 m,Amazon,5,NEW,
+Loop,Hose clamps or zip ties,For every barb,1,Hardware store,5,NEW,
+Loop,Drain valve + funnel,At loop low point,1,Hardware store,8,NEW,
+Loop,Coolant,Distilled water + inhibitor,1,Grocery/PC cooling,15-25,to buy,
+Loop,Commissioning block,Cheap aluminum CPU water block,1,AliExpress,15,to buy,
+Bench,Drip tray,Shallow storage bin under loop,1,Hardware store,10,NEW,
+Bench,Mounting board,Plywood or aluminum base + raised electronics shelf,1,Hardware store,15,NEW,
+Assembly,Insulation,Ceramic-fiber or calcium-silicate board + PTFE spacers,1,McMaster/Amazon,25-40,to buy,
+Assembly,Clamp,Aluminum plate; threaded rods; springs; shoulder bolts,1,McMaster/hardware,30-50,to buy,
+Assembly,Locating frame,Printed frame centering plate on neck,1,Print,2,NEW,
+Assembly,Thermal paste,Kryonaut + second paste,1,Amazon,20-30,to buy,
+Assembly,Thermal epoxy,For plate-base thermocouples,1,Amazon,10,NEW,
+Assembly,Kapton tape,10 mm x 33 m,1,AliExpress,2.32,in cart,
+Assembly,Lapping kit,Float glass + 600/1000 grit wet-and-dry,1,Hardware store,10,to buy,
+Measurement,Caliper,150 mm digital,1,AliExpress,11.60,in cart,Optional if owned
+Measurement,USB microscope,1000X,1,AliExpress,16.65,in cart,Optional; for pin measurements
+Measurement,Feeler gauge set,32 pc 0.03-1 mm,1,AliExpress,4.02,in cart,Flatness checks
+Measurement,Jewelry scale,0.001 g,1,AliExpress,8-16,buy in Jan,Paste mass per remount; not needed until testing
+Measurement,Manometer tube,2 m clear vinyl tube + tape measure,1,Hardware store,5,NEW,Pressure sensor calibration
+Consumables,Cleaning,99% IPA; lint-free wipes; nitrile gloves; spreader,1,Pharmacy,15,NEW,
+Safety,PPE,N95 masks + gloves + safety glasses,1,Hardware store,15,NEW,For insulation board and lapping
